@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ICANIO Tech School – Build an Industry Ready Tech Career</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@300;400;600&family=Manrope:wght@400;500&family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#020c10;--body:#272727;--blue:#005ce6;--soft:#c9d4eb;--line:#e6e6e6;
+--grad:linear-gradient(146deg,#3ee1ff 26.5%,#0011ca 95.8%);
+--cta:linear-gradient(#0067ff,#003e99);--pill:linear-gradient(#0b111e,#080c14);
+--serif:Georgia,"Times New Roman",serif;--sans:Onest,system-ui,sans-serif}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:#fff;color:var(--body);padding-bottom:env(safe-area-inset-bottom,0px)}
+img,svg{max-width:100%}
+.gt{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+.cta{display:inline-flex;align-items:center;gap:8px;padding:16px 16px 16px 24px;border-radius:12px;background:var(--cta);color:#fff;font:500 16px var(--sans);text-decoration:none;border:0;cursor:pointer;transition:transform .2s,box-shadow .2s}
+.cta:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(0,103,255,.35)}
+.cta svg{width:18px;height:18px}
+.tag{display:inline-flex;align-items:center;gap:8px;padding:11px 16px;border-radius:40px;background:linear-gradient(#131519,#080c14);color:#fff;font-size:14px;text-transform:uppercase}
+.tag svg{width:13px;height:12px}
+h2{font:400 40px/54px var(--serif);color:var(--ink)}
+.lead{font-size:18px;line-height:26px}
+
+/* banner */
+.banner{position:relative;background:#03050e;color:#fff;overflow:hidden;padding-top:env(safe-area-inset-top,0px);
+background-image:radial-gradient(circle at 15% 0,rgba(62,225,255,.16),transparent 40%),radial-gradient(circle at 85% 0,rgba(0,17,202,.28),transparent 40%)}
+nav{position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;padding:24px 100px;gap:16px}
+.logo{font:700 22px var(--sans);letter-spacing:.04em}
+.menu{display:flex;padding:0 7px;border-radius:12px;background:var(--pill)}
+.menu a{display:flex;align-items:center;gap:4px;height:52px;padding:0 12px;color:var(--soft);font:400 16px Manrope,sans-serif;text-decoration:none;transition:color .2s}
+.menu a:hover{color:#fff}
+.menu svg{width:14px;height:14px}
+.right{display:flex;align-items:center;gap:24px}
+.right .sec{display:flex;align-items:center;gap:8px;padding:16px 16px 16px 22px;border-radius:12px;background:var(--pill);color:#fff;font:400 16px Manrope,sans-serif;text-decoration:none}
+.hero{position:relative;z-index:1;text-align:center;max-width:1030px;margin:0 auto;padding:96px 24px 48px;display:flex;flex-direction:column;align-items:center;gap:48px}
+.hero h1{font:400 72px/1.15 var(--serif);color:#e5edff}
+.hero h1 .l2{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;align-items:baseline;font-size:64px;color:#fff}
+.hero h1 .l2 b{font:italic 700 72px var(--serif)}
+.hero p{font-size:18px;line-height:26px;color:var(--soft);max-width:818px;margin:24px auto 0}
+.stack{position:relative;z-index:1;max-width:832px;margin:0 auto;padding:0 24px 24px}
+.icons{display:flex;justify-content:center;gap:56px;margin-bottom:48px}
+.ico{width:56px;height:56px;border:2px solid #040e3b;border-radius:8px;background:#000105;display:grid;place-items:center;font:600 12px "Geist Mono",monospace;color:#8d8d8d;transition:border-color .2s,transform .2s}
+.ico:hover{border-color:#3ee1ff;transform:translateY(-3px)}
+.term-wrap{position:relative;height:311px}
+.term{position:absolute;border:1px solid rgba(56,57,58,.52);border-radius:15px;overflow:hidden;font-family:"Geist Mono",monospace;color:#8d8d8d}
+.term .bar{display:flex;gap:8px;align-items:center;padding:8px 16px;background:inherit}
+.term .bar i{width:10px;height:10px;border-radius:99px;opacity:.78}
+.term .bar span{margin-left:auto;margin-right:auto;font-size:12px}
+.term .body{padding:24px;font-size:12px;line-height:16.8px}
+.t1,.t2{top:0;width:300px;background:#1f2020;opacity:.3}
+.t1{left:0}.t2{right:0}
+.t1 .body,.t2 .body{background:#111;height:150px}
+.main{left:50%;transform:translateX(-50%);top:84px;width:600px;max-width:100%;background:#121314}
+.main .body{background:#01040c;color:#fff;font-size:13.5px;line-height:1.5;display:flex;flex-direction:column;gap:20px;text-align:left}
+.pk{color:#ff79c6;font-weight:600}.gn{color:#50fa7b;font-weight:600}.yl{color:#f1fa8c}
+
+/* about */
+.about{display:grid;grid-template-columns:1fr 503px;gap:149px;align-items:center;padding:96px 0 48px}
+.about .txt{display:flex;flex-direction:column;gap:48px;align-items:flex-start}
+.about .txt>div{display:flex;flex-direction:column;gap:16px;align-items:flex-start}
+.photo{height:356px;border-radius:16px;background:linear-gradient(135deg,#061939,#0b3a8a 60%,#3ee1ff);display:grid;place-items:center;color:rgba(255,255,255,.6);font-size:14px;overflow:hidden}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;padding:0 0 80px}
+.stat{border-right:1px solid var(--line);padding:12px 0;display:flex;flex-direction:column;gap:40px;transition:transform .25s}
+.stat:last-child{border:0}
+.stat:hover{transform:translateY(-4px)}
+.stat b{font:700 60px/1 var(--sans);color:var(--ink)}
+.stat span{font-size:20px}
+
+/* internships */
+.intern{background:#f8fafd;padding:80px 0;display:flex;flex-direction:column;align-items:center;gap:48px}
+.head{display:flex;flex-direction:column;align-items:center;gap:16px;text-align:center;padding:0 24px}
+.head p{max-width:818px}
+.switch{display:flex;align-items:center;gap:24px;font:500 20px var(--sans);color:var(--body);margin-top:16px}
+.tog{width:52px;height:24px;background:var(--blue);border-radius:60px;padding:2px;display:flex;justify-content:flex-end;border:0;cursor:pointer}
+.tog i{width:20px;height:20px;border-radius:60px;background:#fff;transition:transform .25s}
+.tog.on i{transform:translateX(-28px)}
+.rail{width:100%;display:flex;gap:16px;overflow-x:auto;padding:0 24px;background:#fff;border-block:1px solid var(--line);scroll-snap-type:x proximity}
+.card{flex:0 0 392px;padding:24px 0;display:flex;flex-direction:column;scroll-snap-align:start;position:relative}
+.card+.card{padding-left:16px;border-left:1px solid var(--line)}
+.card .img{height:220px;border-radius:4px;overflow:hidden;background:linear-gradient(135deg,#020c10,#0b3a8a);transition:filter .3s}
+.card:hover .img{filter:brightness(1.15)}
+.card .c{display:flex;flex-direction:column;gap:24px;padding-top:24px;flex:1;justify-content:space-between}
+.card h3{font:600 24px var(--sans);color:var(--ink);margin-bottom:8px}
+.card p{font-size:16px;line-height:22px;color:#3a3a3a}
+.card .d{font-weight:500;color:var(--body);margin-top:16px}
+.ghost{align-self:flex-start;display:inline-flex;gap:8px;align-items:center;padding:11px 11px 11px 14px;border:1px solid var(--blue);border-radius:8px;color:var(--blue);font:600 14px var(--sans);text-decoration:none;transition:background .2s,color .2s}
+.ghost:hover{background:var(--blue);color:#fff}
+.ghost svg{width:18px;height:18px}
+
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
+.reveal.in{opacity:1;transform:none}
+
+@media(max-width:1100px){nav{padding:20px 24px}.menu{display:none}.about{grid-template-columns:1fr;gap:40px}.stats{grid-template-columns:repeat(2,1fr)}.stat:nth-child(2){border:0}}
+@media(max-width:700px){.hero h1{font-size:40px}.hero h1 .l2{font-size:34px}.hero h1 .l2 b{font-size:40px}.icons{gap:12px}.term-wrap .t1,.term-wrap .t2{display:none}.right .sec{display:none}h2{font-size:30px;line-height:40px}.card{flex-basis:300px}}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute"><defs>
+<symbol id="arr" viewBox="0 0 18 18"><path d="M3 9h12m-5-5 5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="chev" viewBox="0 0 14 14"><path d="m3 5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="spark" viewBox="0 0 13 12"><path d="M6.5 0 8 4.5 13 6 8 7.5 6.5 12 5 7.5 0 6 5 4.5Z" fill="#3ee1ff"/></symbol>
+</defs></svg>
+
+<header class="banner">
+  <nav>
+    <div class="logo">ICANIO</div>
+    <div class="menu">
+      <a href="#">Internship <svg><use href="#chev"/></svg></a>
+      <a href="#">Students <svg><use href="#chev"/></svg></a>
+      <a href="#">Colleges <svg><use href="#chev"/></svg></a>
+      <a href="#">FAQ’s</a>
+      <a href="#">About Us <svg><use href="#chev"/></svg></a>
+    </div>
+    <div class="right">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#c9d4eb" stroke-width="1.6" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg>
+      <a class="sec" href="#">Contact Us <svg width="20" height="20"><use href="#arr"/></svg></a>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div>
+      <h1>Build an Industry
+        <span class="l2">Ready Tech Career With <b class="gt">ICANIO</b></span></h1>
+      <p>Tech internships, career programs and college partnerships taught by the engineers who build real products at Icanio Technologies. Learn on live projects, get mentored 1:1 and leave with work you can show.</p>
+    </div>
+    <a class="cta" href="#internships">Explore Internship <svg><use href="#arr"/></svg></a>
+  </section>
+
+  <div class="stack">
+    <div class="icons" aria-hidden="true">
+      <div class="ico">Git</div><div class="ico">Fig</div><div class="ico">Py</div><div class="ico">Java</div><div class="ico">GCP</div>
+    </div>
+    <div class="term-wrap">
+      <div class="term t1"><div class="bar"><i style="background:#9c3c3c"></i><i style="background:#b8a437"></i><i style="background:#619c3c"></i><span>~/customer-feedback</span></div>
+        <div class="body">$ taskforge deploy model-v2 --env production<br>✔ Validating model<br><br>Thinking..</div></div>
+      <div class="term t2"><div class="bar"><i style="background:#9c3c3c"></i><i style="background:#b8a437"></i><i style="background:#619c3c"></i><span>~/onboarding-sequence</span></div>
+        <div class="body">$ taskforge classify tickets --source inbox --auto-assign<br>Classifying with model: support-router</div></div>
+      <div class="term main"><div class="bar"><i style="background:#9c3c3c"></i><i style="background:#b8a437"></i><i style="background:#619c3c"></i><span>~/models/Phyton</span></div>
+        <div class="body">
+          <div>#  main.py</div>
+          <div><span class="pk">import</span> my_moduel as mm # <span class="gn">Alias</span> my_module as mm</div>
+          <div>name = <span class="yl">“Bob”</span><br>result = mm.<span class="gn">greet</span> (name)<br><span class="gn">print</span> (result)</div>
+        </div></div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="wrap about reveal">
+    <div class="txt">
+      <div>
+        <span class="tag"><svg><use href="#spark"/></svg>about us</span>
+        <h2>Where Practical <span class="gt">Learning Meets</span> Real-World Technology</h2>
+        <p class="lead">Backed by real industry experience, Icanio Tech School helps students and freshers build practical skills through hands-on learning, expert guidance and real-world projects.</p>
+      </div>
+      <a class="cta" href="#">Discover Our Story <svg><use href="#arr"/></svg></a>
+    </div>
+    <div class="photo" role="img" aria-label="Icanio student team portrait">Student team portrait</div>
+  </section>
+
+  <section class="wrap stats reveal">
+    <div class="stat"><b>90%</b><span>Placed within 5 months</span></div>
+    <div class="stat"><b>10+</b><span>Tech stacks taught</span></div>
+    <div class="stat"><b>2k+</b><span>Students trained</span></div>
+    <div class="stat"><b>1k+</b><span>Students placed</span></div>
+  </section>
+
+  <section class="intern" id="internships">
+    <div class="head reveal">
+      <span class="tag"><svg><use href="#spark"/></svg>internship’s</span>
+      <h2>Tech <span class="gt">Internships</span> for Students &amp; Colleges</h2>
+      <p class="lead">Our tech internships follow the same tools and workflows our delivery teams use. Choose a track, then choose a duration of up to six months.</p>
+      <div class="switch"><span>Engineering</span><button class="tog" id="tog" aria-label="Toggle Engineering / Non-Engineering"><i></i></button><span>Non-Engineering</span></div>
+    </div>
+    <div class="rail">
+      <article class="card"><div class="img"></div><div class="c"><div><h3>Frontend Development</h3><p>Build responsive interfaces with HTML, CSS, JavaScript, React and TypeScript, then deploy them.</p><p class="d">Duration - 15days to 6 months</p></div><a class="ghost" href="#">View Course Details <svg><use href="#arr"/></svg></a></div></article>
+      <article class="card"><div class="img"></div><div class="c"><div><h3>Backend Development</h3><p>Design APIs, databases and server logic, and learn how production services are tested and shipped.</p><p class="d">Duration - 15days to 6 months</p></div><a class="ghost" href="#">View Course Details <svg><use href="#arr"/></svg></a></div></article>
+      <article class="card"><div class="img"></div><div class="c"><div><h3>Software Testing</h3><p>Take a web product from interface to database to deployment on one end-to-end project.</p><p class="d">Duration - 15days to 6 months</p></div><a class="ghost" href="#">View Course Details <svg><use href="#arr"/></svg></a></div></article>
+      <article class="card"><div class="img"></div><div class="c"><div><h3>Full Stack Development</h3><p>Build four full stack apps while learning React, Node.js, databases and cloud deployment with expert mentorship.</p><p class="d">Duration - 15days to 6 months</p></div><a class="ghost" href="#">View Course Details <svg><use href="#arr"/></svg></a></div></article>
+    </div>
+    <a class="cta" href="#">See all 15 Internships <svg><use href="#arr"/></svg></a>
+  </section>
+</main>
+
+<script>
+(function(){
+  var t=document.getElementById('tog');
+  t.addEventListener('click',function(){t.classList.toggle('on')});
+  var els=document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return}
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15});
+  els.forEach(function(e){io.observe(e)});
+})();
+</script>
+</body>
+</html>
